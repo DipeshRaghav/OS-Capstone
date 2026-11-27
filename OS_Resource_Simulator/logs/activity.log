@@ -1,0 +1,82 @@
+2026-11-27 00:42:49,814 | INFO    | main | Application started (demo=True)
+2026-11-27 00:42:49,814 | INFO    | scheduler | Loaded 6 processes from /home/claude/OS_Resource_Simulator/data/processes.csv
+2026-11-27 00:42:49,814 | INFO    | scheduler | Scheduler comparison done for 6 processes (q=3)
+2026-11-27 00:42:50,531 | INFO    | reporting | Saved /home/claude/OS_Resource_Simulator/outputs/tables/scheduler_comparison.txt
+2026-11-27 00:42:50,531 | INFO    | memory | Paging compared: 20 refs, 3 frames
+2026-11-27 00:42:50,532 | INFO    | reporting | Saved /home/claude/OS_Resource_Simulator/outputs/traces/paging_fifo_trace.txt
+2026-11-27 00:42:50,532 | INFO    | reporting | Saved /home/claude/OS_Resource_Simulator/outputs/traces/paging_lru_trace.txt
+2026-11-27 00:42:50,532 | INFO    | reporting | Saved /home/claude/OS_Resource_Simulator/outputs/traces/paging_opt_trace.txt
+2026-11-27 00:42:50,532 | INFO    | reporting | Saved /home/claude/OS_Resource_Simulator/outputs/tables/paging_comparison.txt
+2026-11-27 00:42:50,735 | INFO    | reporting | Saved /home/claude/OS_Resource_Simulator/outputs/tables/allocation_comparison.txt
+2026-11-27 00:42:50,735 | INFO    | deadlock | Safety check -> SAFE seq=['P1', 'P3', 'P4', 'P0', 'P2']
+2026-11-27 00:42:50,735 | INFO    | deadlock | Safety check -> SAFE seq=['P1', 'P3', 'P4', 'P0', 'P2']
+2026-11-27 00:42:50,735 | INFO    | deadlock | P1 request [1, 0, 2] GRANTED
+2026-11-27 00:42:50,735 | INFO    | deadlock | Safety check -> UNSAFE seq=[]
+2026-11-27 00:42:50,735 | INFO    | deadlock | P4 request [3, 3, 0] denied (unsafe)
+2026-11-27 00:42:50,736 | INFO    | deadlock | Safety check -> SAFE seq=['P3', 'P1', 'P2', 'P0', 'P4']
+2026-11-27 00:42:50,736 | INFO    | deadlock | P0 request [0, 2, 0] GRANTED
+2026-11-27 00:42:50,736 | WARNING | deadlock | P0 request [8, 0, 0] exceeds need
+2026-11-27 00:42:50,736 | INFO    | deadlock | Detection: deadlocked=['P1', 'P2', 'P3', 'P4']
+2026-11-27 00:42:50,736 | INFO    | storage | Disk compared: 8 requests head=53
+2026-11-27 00:42:50,736 | INFO    | reporting | Saved /home/claude/OS_Resource_Simulator/outputs/tables/disk_comparison.txt
+2026-11-27 00:42:51,437 | INFO    | bash_bridge | bash sysinfo.sh () -> rc=0
+2026-11-27 00:42:51,447 | INFO    | bash_bridge | bash top_procs.sh (5,) -> rc=0
+2026-11-27 00:42:51,458 | INFO    | bash_bridge | bash archive_logs.sh () -> rc=0
+2026-11-27 00:43:16,904 | INFO    | deadlock | Safety check -> SAFE seq=['P1', 'P3', 'P4', 'P0', 'P2']
+2026-11-27 00:43:16,904 | INFO    | deadlock | Safety check -> SAFE seq=['P1', 'P3', 'P4', 'P0', 'P2']
+2026-11-27 00:43:16,904 | INFO    | deadlock | P1 request [1, 0, 2] GRANTED
+2026-11-27 00:43:16,904 | INFO    | deadlock | Safety check -> UNSAFE seq=[]
+2026-11-27 00:43:16,904 | INFO    | deadlock | P4 request [3, 3, 0] denied (unsafe)
+2026-11-27 00:43:16,904 | WARNING | deadlock | P0 request [8, 0, 0] exceeds need
+2026-11-27 00:43:16,904 | INFO    | deadlock | P1 request [1, 0, 0] must wait
+2026-11-27 00:43:16,904 | INFO    | deadlock | Safety check -> UNSAFE seq=[]
+2026-11-27 00:43:16,904 | INFO    | deadlock | Detection: deadlocked=['P1', 'P2', 'P3', 'P4']
+2026-11-27 00:43:16,904 | INFO    | deadlock | Detection: deadlocked=[]
+2026-11-27 00:43:16,904 | ERROR   | utils | process id=99 above maximum 4
+2026-11-27 00:43:16,905 | ERROR   | utils | frames=0 below minimum 1
+2026-11-27 00:43:16,905 | ERROR   | utils | frames=-2 below minimum 1
+2026-11-27 00:43:16,905 | ERROR   | utils | Invalid integer for frames: 'abc'
+2026-11-27 00:43:16,905 | ERROR   | utils | frames=65 above maximum 64
+2026-11-27 00:43:16,905 | ERROR   | utils | Invalid integer for page reference: 'x'
+2026-11-27 00:43:16,905 | INFO    | scheduler | Loaded 6 processes from /home/claude/OS_Resource_Simulator/data/processes.csv
+2026-11-27 00:43:16,905 | INFO    | scheduler | Loaded 6 processes from /home/claude/OS_Resource_Simulator/data/processes.csv
+2026-11-27 00:43:16,905 | INFO    | scheduler | Loaded 6 processes from /home/claude/OS_Resource_Simulator/data/processes.csv
+2026-11-27 00:43:16,905 | INFO    | scheduler | Loaded 6 processes from /home/claude/OS_Resource_Simulator/data/processes.csv
+2026-11-27 00:43:16,906 | INFO    | scheduler | Scheduler comparison done for 6 processes (q=3)
+2026-11-27 00:43:16,906 | INFO    | scheduler | Loaded 6 processes from /home/claude/OS_Resource_Simulator/data/processes.csv
+2026-11-27 00:43:16,906 | INFO    | scheduler | Loaded 6 processes from /home/claude/OS_Resource_Simulator/data/processes.csv
+2026-11-27 00:43:16,906 | INFO    | scheduler | Loaded 6 processes from /home/claude/OS_Resource_Simulator/data/processes.csv
+2026-11-27 00:43:16,906 | INFO    | scheduler | Loaded 6 processes from /home/claude/OS_Resource_Simulator/data/processes.csv
+2026-11-27 00:43:16,906 | INFO    | scheduler | Loaded 6 processes from /home/claude/OS_Resource_Simulator/data/processes.csv
+2026-11-27 00:43:16,906 | ERROR   | utils | time quantum=0 below minimum 1
+2026-11-27 00:43:16,906 | INFO    | scheduler | Loaded 6 processes from /home/claude/OS_Resource_Simulator/data/processes.csv
+2026-11-27 00:43:16,906 | ERROR   | utils | time quantum=-1 below minimum 1
+2026-11-27 00:43:16,906 | INFO    | scheduler | Loaded 6 processes from /home/claude/OS_Resource_Simulator/data/processes.csv
+2026-11-27 00:43:16,906 | ERROR   | utils | Invalid integer for time quantum: 'x'
+2026-11-27 00:43:16,906 | ERROR   | utils | Invalid integer for burst(P1): 'abc'
+2026-11-27 00:43:16,906 | ERROR   | scheduler | Process file not found: /no/such/file.csv
+2026-11-27 00:43:16,907 | ERROR   | utils | burst(A)=0 below minimum 1
+2026-11-27 00:43:16,920 | INFO    | bash_bridge | bash sysinfo.sh () -> rc=0
+2026-11-27 00:43:16,926 | INFO    | bash_bridge | bash top_procs.sh (3,) -> rc=0
+2026-11-27 00:43:16,928 | INFO    | bash_bridge | bash top_procs.sh ('abc',) -> rc=1
+2026-11-27 00:43:16,928 | ERROR   | bash_bridge | script missing: /home/claude/OS_Resource_Simulator/scripts/does_not_exist.sh
+2026-11-27 00:43:16,929 | INFO    | storage | Disk compared: 8 requests head=53
+2026-11-27 00:43:16,929 | ERROR   | utils | head=99 above maximum 9
+2026-11-27 00:43:16,929 | ERROR   | utils | cylinder request=50 above maximum 9
+2026-11-27 00:43:16,929 | ERROR   | utils | Invalid integer for cylinder request: 'x'
+2026-11-27 00:43:16,929 | ERROR   | utils | head=-1 below minimum 0
+2026-11-27 00:43:20,046 | INFO    | main | Application started (demo=False)
+2026-11-27 00:43:20,046 | WARNING | main | Invalid menu choice '9'
+2026-11-27 00:43:20,046 | WARNING | main | Invalid menu choice 'abc'
+2026-11-27 00:43:20,046 | INFO    | main | Menu: CPU Scheduling (FCFS/SJF/SRTF/Priority/RR)
+2026-11-27 00:43:20,046 | ERROR   | utils | Invalid integer for burst(P1): 'abc'
+2026-11-27 00:43:20,046 | INFO    | main | Menu: CPU Scheduling (FCFS/SJF/SRTF/Priority/RR)
+2026-11-27 00:43:20,046 | INFO    | scheduler | Loaded 6 processes from data/processes.csv
+2026-11-27 00:43:20,047 | ERROR   | utils | time quantum=0 below minimum 1
+2026-11-27 00:43:20,047 | INFO    | main | Menu: Memory Management (Paging + Allocation)
+2026-11-27 00:43:20,047 | ERROR   | utils | frames=0 below minimum 1
+2026-11-27 00:43:20,047 | INFO    | main | Menu: Disk / Storage Scheduling
+2026-11-27 00:43:20,047 | INFO    | main | Menu: Bash System Snapshot
+2026-11-27 00:43:20,062 | INFO    | bash_bridge | bash sysinfo.sh () -> rc=0
+2026-11-27 00:43:20,069 | INFO    | bash_bridge | bash top_procs.sh (5,) -> rc=0
+2026-11-27 00:43:20,069 | INFO    | main | Session ended

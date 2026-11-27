@@ -1,0 +1,44 @@
+test_TC21_safe_state (test_deadlock.TestDeadlock.test_TC21_safe_state) ... ok
+test_TC22_request_granted (test_deadlock.TestDeadlock.test_TC22_request_granted) ... ok
+test_TC23_request_unsafe_denied (test_deadlock.TestDeadlock.test_TC23_request_unsafe_denied) ... ok
+test_TC24_request_exceeds_need (test_deadlock.TestDeadlock.test_TC24_request_exceeds_need) ... ok
+test_TC25_request_exceeds_available_waits (test_deadlock.TestDeadlock.test_TC25_request_exceeds_available_waits) ... ok
+test_TC26_unsafe_state (test_deadlock.TestDeadlock.test_TC26_unsafe_state) ... ok
+test_TC27_detection (test_deadlock.TestDeadlock.test_TC27_detection) ... ok
+test_TC28_no_deadlock_when_resources_free (test_deadlock.TestDeadlock.test_TC28_no_deadlock_when_resources_free) ... ok
+test_TC29_invalid_states (test_deadlock.TestDeadlock.test_TC29_invalid_states) ... ok
+test_TC12_known_fault_counts (test_memory.TestMemory.test_TC12_known_fault_counts) ... ok
+test_TC13_opt_is_lower_bound (test_memory.TestMemory.test_TC13_opt_is_lower_bound) ... ok
+test_TC14_belady_anomaly_detected (test_memory.TestMemory.test_TC14_belady_anomaly_detected) ... ok
+test_TC15_one_frame_all_distinct_changes (test_memory.TestMemory.test_TC15_one_frame_all_distinct_changes) ... ok
+test_TC16_frames_ge_unique_pages (test_memory.TestMemory.test_TC16_frames_ge_unique_pages) ... ok
+test_TC17_hits_plus_faults (test_memory.TestMemory.test_TC17_hits_plus_faults) ... ok
+test_TC18_invalid_frames_and_refs (test_memory.TestMemory.test_TC18_invalid_frames_and_refs) ... ok
+test_TC19_allocation_strategies (test_memory.TestMemory.test_TC19_allocation_strategies) ... ok
+test_TC20_allocation_invalid (test_memory.TestMemory.test_TC20_allocation_invalid) ... ok
+test_TC01_fcfs_known_values (test_scheduler.TestScheduler.test_TC01_fcfs_known_values) ... ok
+test_TC02_sjf_beats_fcfs (test_scheduler.TestScheduler.test_TC02_sjf_beats_fcfs) ... ok
+test_TC03_srtf_optimal_waiting (test_scheduler.TestScheduler.test_TC03_srtf_optimal_waiting) ... ok
+test_TC04_rr_conserves_burst_time (test_scheduler.TestScheduler.test_TC04_rr_conserves_burst_time) ... ok
+test_TC05_idle_gap_handled (test_scheduler.TestScheduler.test_TC05_idle_gap_handled) ... ok
+test_TC06_single_process (test_scheduler.TestScheduler.test_TC06_single_process) ... ok
+test_TC07_quantum_larger_than_burst_equals_fcfs (test_scheduler.TestScheduler.test_TC07_quantum_larger_than_burst_equals_fcfs) ... ok
+test_TC08_invalid_quantum (test_scheduler.TestScheduler.test_TC08_invalid_quantum) ... ok
+test_TC09_bad_csv_value (test_scheduler.TestScheduler.test_TC09_bad_csv_value) ... ok
+test_TC10_missing_file (test_scheduler.TestScheduler.test_TC10_missing_file) ... ok
+test_TC11_duplicate_pid_and_zero_burst (test_scheduler.TestScheduler.test_TC11_duplicate_pid_and_zero_burst) ... ok
+test_TC37_sysinfo (test_storage_bash.TestBash.test_TC37_sysinfo) ... ok
+test_TC38_top_procs_valid_and_invalid (test_storage_bash.TestBash.test_TC38_top_procs_valid_and_invalid) ... ok
+test_TC39_missing_script_is_graceful (test_storage_bash.TestBash.test_TC39_missing_script_is_graceful) ... ok
+test_TC30_fcfs_640 (test_storage_bash.TestStorage.test_TC30_fcfs_640) ... ok
+test_TC31_sstf_236 (test_storage_bash.TestStorage.test_TC31_sstf_236) ... ok
+test_TC32_scan_look_cscan (test_storage_bash.TestStorage.test_TC32_scan_look_cscan) ... ok
+test_TC33_look_never_worse_than_scan (test_storage_bash.TestStorage.test_TC33_look_never_worse_than_scan) ... ok
+test_TC34_all_requests_served (test_storage_bash.TestStorage.test_TC34_all_requests_served) ... ok
+test_TC35_boundary_head_at_edges (test_storage_bash.TestStorage.test_TC35_boundary_head_at_edges) ... ok
+test_TC36_invalid_inputs (test_storage_bash.TestStorage.test_TC36_invalid_inputs) ... ok
+
+----------------------------------------------------------------------
+Ran 39 tests in 0.025s
+
+OK

@@ -1,0 +1,25 @@
+TRACE - FIFO (3 frames)
++-----+--------+--------+
+| Ref | Frames | Result |
++-----+--------+--------+
+| 7   | 7      | FAULT  |
+| 0   | 7 0    | FAULT  |
+| 1   | 7 0 1  | FAULT  |
+| 2   | 0 1 2  | FAULT  |
+| 0   | 0 1 2  | hit    |
+| 3   | 1 2 3  | FAULT  |
+| 0   | 2 3 0  | FAULT  |
+| 4   | 3 0 4  | FAULT  |
+| 2   | 0 4 2  | FAULT  |
+| 3   | 4 2 3  | FAULT  |
+| 0   | 2 3 0  | FAULT  |
+| 3   | 2 3 0  | hit    |
+| 2   | 2 3 0  | hit    |
+| 1   | 3 0 1  | FAULT  |
+| 2   | 0 1 2  | FAULT  |
+| 0   | 0 1 2  | hit    |
+| 1   | 0 1 2  | hit    |
+| 7   | 1 2 7  | FAULT  |
+| 0   | 2 7 0  | FAULT  |
+| 1   | 7 0 1  | FAULT  |
++-----+--------+--------+

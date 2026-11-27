@@ -1,0 +1,118 @@
+
+==== OS Resource Simulator v1.0.0 ====
+ 1. CPU Scheduling (FCFS/SJF/SRTF/Priority/RR)
+ 2. Memory Management (Paging + Allocation)
+ 3. Deadlock Handling (Banker's + Detection)
+ 4. Disk / Storage Scheduling
+ 5. Bash System Snapshot
+ 6. Run FULL demo
+ 7. Archive logs/outputs (Bash)
+ 0. Exit
+Choose: Invalid choice - enter a number from the menu.
+
+==== OS Resource Simulator v1.0.0 ====
+ 1. CPU Scheduling (FCFS/SJF/SRTF/Priority/RR)
+ 2. Memory Management (Paging + Allocation)
+ 3. Deadlock Handling (Banker's + Detection)
+ 4. Disk / Storage Scheduling
+ 5. Bash System Snapshot
+ 6. Run FULL demo
+ 7. Archive logs/outputs (Bash)
+ 0. Exit
+Choose: Invalid choice - enter a number from the menu.
+
+==== OS Resource Simulator v1.0.0 ====
+ 1. CPU Scheduling (FCFS/SJF/SRTF/Priority/RR)
+ 2. Memory Management (Paging + Allocation)
+ 3. Deadlock Handling (Banker's + Detection)
+ 4. Disk / Storage Scheduling
+ 5. Bash System Snapshot
+ 6. Run FULL demo
+ 7. Archive logs/outputs (Bash)
+ 0. Exit
+Choose: CSV path [/home/claude/OS_Resource_Simulator/data/processes.csv]: Time quantum [3]: Input error: burst(P1) must be an integer, got 'abc'
+
+==== OS Resource Simulator v1.0.0 ====
+ 1. CPU Scheduling (FCFS/SJF/SRTF/Priority/RR)
+ 2. Memory Management (Paging + Allocation)
+ 3. Deadlock Handling (Banker's + Detection)
+ 4. Disk / Storage Scheduling
+ 5. Bash System Snapshot
+ 6. Run FULL demo
+ 7. Archive logs/outputs (Bash)
+ 0. Exit
+Choose: CSV path [/home/claude/OS_Resource_Simulator/data/processes.csv]: Time quantum [3]: INPUT PROCESSES
++-----+---------+-------+----------+
+| PID | Arrival | Burst | Priority |
++-----+---------+-------+----------+
+| P1  | 0       | 8     | 3        |
+| P2  | 1       | 4     | 1        |
+| P3  | 2       | 9     | 4        |
+| P4  | 3       | 5     | 2        |
+| P5  | 4       | 2     | 5        |
+| P6  | 6       | 6     | 2        |
++-----+---------+-------+----------+
+Input error: time quantum must be >= 1, got 0
+
+==== OS Resource Simulator v1.0.0 ====
+ 1. CPU Scheduling (FCFS/SJF/SRTF/Priority/RR)
+ 2. Memory Management (Paging + Allocation)
+ 3. Deadlock Handling (Banker's + Detection)
+ 4. Disk / Storage Scheduling
+ 5. Bash System Snapshot
+ 6. Run FULL demo
+ 7. Archive logs/outputs (Bash)
+ 0. Exit
+Choose: Reference string (space separated) or blank for sample []: Number of frames [3]: Input error: frames must be >= 1, got 0
+
+==== OS Resource Simulator v1.0.0 ====
+ 1. CPU Scheduling (FCFS/SJF/SRTF/Priority/RR)
+ 2. Memory Management (Paging + Allocation)
+ 3. Deadlock Handling (Banker's + Detection)
+ 4. Disk / Storage Scheduling
+ 5. Bash System Snapshot
+ 6. Run FULL demo
+ 7. Archive logs/outputs (Bash)
+ 0. Exit
+Choose: Requests (space separated) or blank for sample []: Head position [50]: Total cylinders [200]: Direction (up/down) [up]: Input error: direction must be 'up' or 'down'
+
+==== OS Resource Simulator v1.0.0 ====
+ 1. CPU Scheduling (FCFS/SJF/SRTF/Priority/RR)
+ 2. Memory Management (Paging + Allocation)
+ 3. Deadlock Handling (Banker's + Detection)
+ 4. Disk / Storage Scheduling
+ 5. Bash System Snapshot
+ 6. Run FULL demo
+ 7. Archive logs/outputs (Bash)
+ 0. Exit
+Choose: HOST SNAPSHOT via Bash (rc=0)
++---------------+-----------------------+
+| Property      | Value                 |
++---------------+-----------------------+
+| hostname      | vm                    |
+| kernel        | Linux 6.18.44-fc-v880 |
+| cpu_cores     | 1                     |
+| mem_total_mb  | 3991                  |
+| mem_used_mb   | 255                   |
+| load_avg      | 0.10 0.03 0.01        |
+| disk_root_use | 40%                   |
++---------------+-----------------------+
+
+Top processes (real, via ps):
+PID COMMAND         %CPU %MEM
+  232 python3         90.2  1.5
+    1 process_api      0.2  0.1
+   28 kworker/u4:1-ev  0.0  0.0
+   69 rclone-filestor  0.0  0.7
+   11 kworker/0:1-eve  0.0  0.0
+
+==== OS Resource Simulator v1.0.0 ====
+ 1. CPU Scheduling (FCFS/SJF/SRTF/Priority/RR)
+ 2. Memory Management (Paging + Allocation)
+ 3. Deadlock Handling (Banker's + Detection)
+ 4. Disk / Storage Scheduling
+ 5. Bash System Snapshot
+ 6. Run FULL demo
+ 7. Archive logs/outputs (Bash)
+ 0. Exit
+Choose: Goodbye.
